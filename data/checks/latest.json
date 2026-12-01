@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T07:48:06Z",
+ "generated": "2026-12-01T07:49:41Z",
  "latest": {
   "revosax|germany/saxony/acts": {
    "attempt": 1,
@@ -14,12 +14,17 @@
     "repo": 791,
     "source_in_scope": 795
    },
-   "check_id": "de-revosax-20261130T070111Z",
+   "check_id": "de-revosax-20261201T070114Z",
    "commits": null,
    "corpus": "germany/saxony/acts",
    "error": null,
-   "finished": "2026-11-30T07:15:17Z",
-   "flags": [],
+   "finished": "2026-12-01T07:14:55Z",
+   "flags": [
+    {
+     "detail": "39 acts new or changed at the source over 7 days ago are not here yet",
+     "flag": "publish-lag"
+    }
+   ],
    "gap": 44,
    "note": "REVOSax's keyword index (A to Z) for the acts in the builder's scope (Gesetze and Verordnungen, as its fetch.py classified the entries), and every held act's page for its versions; an act held here and not in the index is still read (its page)",
    "outcome": "no-change",
@@ -38,7 +43,7 @@
    },
    "snapshot": null,
    "source": "revosax",
-   "started": "2026-11-30T07:01:11Z",
+   "started": "2026-12-01T07:01:14Z",
    "unexplained": 0,
    "verify": null
   }
