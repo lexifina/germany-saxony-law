@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T07:47:23Z",
+ "generated": "2026-12-03T07:49:10Z",
  "latest": {
   "revosax|germany/saxony/acts": {
    "attempt": 1,
@@ -14,11 +14,11 @@
     "repo": 791,
     "source_in_scope": 795
    },
-   "check_id": "de-revosax-20261202T070116Z",
+   "check_id": "de-revosax-20261203T070235Z",
    "commits": null,
    "corpus": "germany/saxony/acts",
    "error": null,
-   "finished": "2026-12-02T07:14:56Z",
+   "finished": "2026-12-03T07:16:15Z",
    "flags": [
     {
      "detail": "39 acts new or changed at the source over 7 days ago are not here yet",
@@ -43,7 +43,7 @@
    },
    "snapshot": null,
    "source": "revosax",
-   "started": "2026-12-02T07:01:16Z",
+   "started": "2026-12-03T07:02:35Z",
    "unexplained": 0,
    "verify": null
   }
