@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Saxony only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-11 07:17 UTC, REVOSax (Saxon State Chancellery): 818 addresses read; 0 added, 0 changed, 0 removed; no change; 44 not published, 0 of them with no reason. Flags: `publish-lag`.
+**Last check:** 2026-12-12 07:14 UTC, REVOSax (Saxon State Chancellery): 818 addresses read; 0 added, 0 changed, 0 removed; no change; 44 not published, 0 of them with no reason. Flags: `publish-lag`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [REVOSax (Saxon State Chancellery)](https://www.revosax.sachsen.de) | `<act>/` | daily | 2026-12-11 07:17 UTC | no change | watched |
+| [REVOSax (Saxon State Chancellery)](https://www.revosax.sachsen.de) | `<act>/` | daily | 2026-12-12 07:14 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-12 07:00](checks/2026-12.md#de-revosax-20261212t070039z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | no change `publish-lag` | — |
 | [2026-12-11 07:03](checks/2026-12.md#de-revosax-20261211t070353z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | no change `publish-lag` | — |
 | [2026-12-10 07:00](checks/2026-12.md#de-revosax-20261210t070032z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | no change `publish-lag` | — |
 | [2026-12-09 16:56](checks/2026-12.md#de-revosax-20261209t165614z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | no change `publish-lag` | — |
