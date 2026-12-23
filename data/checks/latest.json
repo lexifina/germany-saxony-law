@@ -1,33 +1,33 @@
 {
- "generated": "2026-12-22T07:38:43Z",
+ "generated": "2026-12-23T07:38:47Z",
  "latest": {
   "revosax|germany/saxony/acts": {
    "attempt": 1,
    "audit": null,
    "census": {
-    "current": 757,
+    "current": 717,
     "gone": 0,
     "held": 792,
     "newest_at_source": null,
     "newest_in_repo": "sachspvdg",
-    "pending": 35,
-    "repo": 791,
-    "source_in_scope": 795
+    "pending": 75,
+    "repo": 790,
+    "source_in_scope": 796
    },
-   "check_id": "de-revosax-20261222T070134Z",
+   "check_id": "de-revosax-20261223T070151Z",
    "commits": null,
    "corpus": "germany/saxony/acts",
    "error": null,
-   "finished": "2026-12-22T07:15:29Z",
+   "finished": "2026-12-23T07:15:31Z",
    "flags": [
     {
      "detail": "39 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
-   "gap": 44,
+   "gap": 86,
    "note": "REVOSax's keyword index (A to Z) for the acts in the builder's scope (Gesetze and Verordnungen, as its fetch.py classified the entries), and every held act's page for its versions; an act held here and not in the index is still read (its page)",
-   "outcome": "no-change",
+   "outcome": "changed",
    "published": {
     "added": [],
     "changed": [],
@@ -37,13 +37,58 @@
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
-    "changed": [],
+    "added": [
+     "vorschrift/21760",
+     "vorschrift/21764"
+    ],
+    "changed": [
+     "vorschrift/11375",
+     "vorschrift/11436",
+     "vorschrift/11539",
+     "vorschrift/11569",
+     "vorschrift/12050",
+     "vorschrift/12067",
+     "vorschrift/12142",
+     "vorschrift/12352",
+     "vorschrift/13789",
+     "vorschrift/13966",
+     "vorschrift/13994",
+     "vorschrift/14070",
+     "vorschrift/16014",
+     "vorschrift/16984",
+     "vorschrift/17393",
+     "vorschrift/1779",
+     "vorschrift/17907",
+     "vorschrift/18140",
+     "vorschrift/18161",
+     "vorschrift/18296",
+     "vorschrift/1908",
+     "vorschrift/19112",
+     "vorschrift/19829",
+     "vorschrift/20371",
+     "vorschrift/20887",
+     "vorschrift/2089",
+     "vorschrift/2111",
+     "vorschrift/2399",
+     "vorschrift/2634",
+     "vorschrift/3241",
+     "vorschrift/3863",
+     "vorschrift/4130",
+     "vorschrift/4334",
+     "vorschrift/4785",
+     "vorschrift/5160",
+     "vorschrift/5198",
+     "vorschrift/5253",
+     "vorschrift/5270",
+     "vorschrift/9613",
+     "vorschrift/9710",
+     "vorschrift/9851"
+    ],
     "removed": []
    },
    "snapshot": null,
    "source": "revosax",
-   "started": "2026-12-22T07:01:34Z",
+   "started": "2026-12-23T07:01:51Z",
    "unexplained": 0,
    "verify": null
   }
