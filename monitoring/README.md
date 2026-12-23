@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Sachsen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-22 07:15 UTC, REVOSax (Sächsische Staatskanzlei): 818 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 44 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `publish-lag`.
+**Letzte Prüfung:** 2026-12-23 07:15 UTC, REVOSax (Sächsische Staatskanzlei): 818 Adressen gelesen; 2 hinzugefügt, 41 geändert, 0 entfernt; Änderungen gefunden; 86 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `publish-lag`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [REVOSax (Sächsische Staatskanzlei)](https://www.revosax.sachsen.de) | `<act>/` | täglich | 2026-12-22 07:15 UTC | keine Änderung | beobachtet |
+| [REVOSax (Sächsische Staatskanzlei)](https://www.revosax.sachsen.de) | `<act>/` | täglich | 2026-12-23 07:15 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-23 07:01](checks/2026-12.md#de-revosax-20261223t070151z) | revosax | 818 | 2 | 41 | 0 | 86 (0) | Änderungen gefunden `publish-lag` | — |
 | [2026-12-22 07:01](checks/2026-12.md#de-revosax-20261222t070134z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | keine Änderung `publish-lag` | — |
 | [2026-12-21 06:59](checks/2026-12.md#de-revosax-20261221t065948z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | keine Änderung `publish-lag` | — |
 | [2026-12-20 07:00](checks/2026-12.md#de-revosax-20261220t070003z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | keine Änderung `publish-lag` | — |
