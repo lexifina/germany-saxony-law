@@ -8,8 +8,8 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### REVOSax (Sächsische Staatskanzlei) · `germany/saxony/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-23 07:15 UTC**.
-- Vorschriften hier: 792; aktuell gegenüber der Quelle: 717; an der Quelle geändert seit der Fassung hier: 75; nicht mehr an der Quelle: 0.
-- Nicht veröffentlicht: 86 (an der Quelle geändert seit der Fassung hier: 75, tritt später in Kraft: 5, neu an der Quelle, hier noch nicht veröffentlicht: 6); ohne Grund: 0.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-29 07:06 UTC**.
+- Vorschriften hier: 0; aktuell gegenüber der Quelle: 0; an der Quelle geändert seit der Fassung hier: 0; nicht mehr an der Quelle: 0.
+- Nicht veröffentlicht: 796 (neu an der Quelle, hier noch nicht veröffentlicht: 796); ohne Grund: 0.
 
 Im Einzelnen: [monitoring/](monitoring/README.md). Für Programme: [data/checks/latest.json](data/checks/latest.json).

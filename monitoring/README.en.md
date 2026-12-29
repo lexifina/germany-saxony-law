@@ -6,18 +6,20 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Saxony only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-23 07:15 UTC, REVOSax (Saxon State Chancellery): 818 addresses read; 2 added, 41 changed, 0 removed; changes found; 86 not published, 0 of them with no reason. Flags: `publish-lag`.
+**Last check:** 2026-12-29 07:06 UTC, REVOSax (Saxon State Chancellery): 26 addresses read; 0 added, 790 changed, 2 removed; changes found, flagged; 796 not published, 0 of them with no reason. Flags: `mass-change`, `publish-lag`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [REVOSax (Saxon State Chancellery)](https://www.revosax.sachsen.de) | `<act>/` | daily | 2026-12-23 07:15 UTC | changes found | watched |
+| [REVOSax (Saxon State Chancellery)](https://www.revosax.sachsen.de) | `<act>/` | daily | 2026-12-29 07:06 UTC | changes found, flagged | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 07:06](checks/2026-12.md#de-revosax-20261229t070623z) | revosax | 26 | 0 | 790 | 2 | 796 (0) | changes found, flagged `mass-change` `publish-lag` | — |
+| [2026-12-28 23:47](checks/2026-12.md#de-revosax-20261228t234741z) | revosax | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 07:01](checks/2026-12.md#de-revosax-20261223t070151z) | revosax | 818 | 2 | 41 | 0 | 86 (0) | changes found `publish-lag` | — |
 | [2026-12-22 07:01](checks/2026-12.md#de-revosax-20261222t070134z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | no change `publish-lag` | — |
 | [2026-12-21 06:59](checks/2026-12.md#de-revosax-20261221t065948z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | no change `publish-lag` | — |
@@ -42,17 +44,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-02 07:01](checks/2026-12.md#de-revosax-20261202t070116z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | no change `publish-lag` | — |
 | [2026-12-01 07:01](checks/2026-12.md#de-revosax-20261201t070114z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | no change `publish-lag` | — |
 | [2026-11-30 07:01](checks/2026-11.md#de-revosax-20261130t070111z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | no change | — |
-| [2026-11-29 07:00](checks/2026-11.md#de-revosax-20261129t070013z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | no change | — |
-| [2026-11-28 09:03](checks/2026-11.md#de-revosax-20261128t090355z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | no change | — |
-| [2026-11-28 08:01](checks/2026-11.md#de-revosax-20261128t080146z) | revosax | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
-| [2026-11-28 07:01](checks/2026-11.md#de-revosax-20261128t070146z) | revosax | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
-| [2026-11-28 06:44](checks/2026-11.md#de-revosax-20261128t064458z) | revosax | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
-| [2026-11-27 07:01](checks/2026-11.md#de-revosax-20261127t070148z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | no change | — |
-| [2026-11-26 07:02](checks/2026-11.md#de-revosax-20261126t070226z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | no change | — |
-| [2026-11-25 07:00](checks/2026-11.md#de-revosax-20261125t070059z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | no change | — |
-| [2026-11-24 07:09](checks/2026-11.md#de-revosax-20261124t070918z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | no change | — |
-| [2026-11-23 23:34](checks/2026-11.md#de-revosax-20261123t233450z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | no change | — |
-| [2026-11-23 20:35](checks/2026-11.md#de-revosax-20261123t203530z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | no change | — |
 
 ## Check it yourself
 
