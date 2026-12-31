@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Sachsen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-29 07:06 UTC, REVOSax (Sächsische Staatskanzlei): 26 Adressen gelesen; 0 hinzugefügt, 790 geändert, 2 entfernt; Änderungen gefunden, mit Hinweis; 796 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `mass-change`, `publish-lag`.
+**Letzte Prüfung:** 2026-12-31 05:06 UTC, REVOSax (Sächsische Staatskanzlei): 26 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 796 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `publish-lag`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [REVOSax (Sächsische Staatskanzlei)](https://www.revosax.sachsen.de) | `<act>/` | täglich | 2026-12-29 07:06 UTC | Änderungen gefunden, mit Hinweis | beobachtet |
+| [REVOSax (Sächsische Staatskanzlei)](https://www.revosax.sachsen.de) | `<act>/` | täglich | 2026-12-31 05:06 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-31 05:05](checks/2026-12.md#de-revosax-20261231t050547z) | revosax | 26 | 0 | 0 | 0 | 796 (0) | keine Änderung `publish-lag` | — |
 | [2026-12-29 07:06](checks/2026-12.md#de-revosax-20261229t070623z) | revosax | 26 | 0 | 790 | 2 | 796 (0) | Änderungen gefunden, mit Hinweis `mass-change` `publish-lag` | — |
 | [2026-12-28 23:47](checks/2026-12.md#de-revosax-20261228t234741z) | revosax | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-23 07:01](checks/2026-12.md#de-revosax-20261223t070151z) | revosax | 818 | 2 | 41 | 0 | 86 (0) | Änderungen gefunden `publish-lag` | — |
@@ -43,7 +44,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-12-03 07:02](checks/2026-12.md#de-revosax-20261203t070235z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | keine Änderung `publish-lag` | — |
 | [2026-12-02 07:01](checks/2026-12.md#de-revosax-20261202t070116z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | keine Änderung `publish-lag` | — |
 | [2026-12-01 07:01](checks/2026-12.md#de-revosax-20261201t070114z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | keine Änderung `publish-lag` | — |
-| [2026-11-30 07:01](checks/2026-11.md#de-revosax-20261130t070111z) | revosax | 818 | 0 | 0 | 0 | 44 (0) | keine Änderung | — |
 
 ## Selbst prüfen
 

@@ -8,7 +8,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### REVOSax (Saxon State Chancellery) · `germany/saxony/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-29 07:06 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-31 05:06 UTC**.
 - Acts held here: 0; current at the source: 0; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 796 (new at the source, not published here yet: 796); with no reason: 0.
 
